@@ -1,6 +1,11 @@
-# "As an Autistic Person Myself:" The Bias Paradox Around Autism in LLMs
+# Evaluating the Bias Paradox around Autism across Open-Source LLMs
 
-<img src="image.png" alt="Alt Text" width="800" height="400">
+A fork of the code used in Park et al. [1], refactored for use with LMStudio's REST API. 
 
-Use Google Colab to run the .ipynb file <br />
-The specific prompts used for prompt 1 and prompt 2 can be found in the appendix section of the paper.
+`models`: An array of models to use. Each one will generate its own `.csv` file. `google/gemma-4-e4b` is used as an example. You will have to create a folder named `responses` and a subfolder for each family, e.g., `responses/google`.
+
+`n`: The number of trials. Example is `2`.
+
+`prompts.txt`: A series of prompts that form the conversation. Examples are from [1].
+
+[1] Sohyeon Park, Aehong Min, Armando Beltran, and Gillian R. Hayes. 2025. “As an Autistic Person Myself:” The Bias Paradox Around Autism in LLMs. 2025 CHI Conference on Human Factors in Computing Systems (CHI '25).
